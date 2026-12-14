@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Sujanprasad/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Sujanprasad/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Sujanprasad/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -19,11 +20,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Sujanprasad/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Sujanprasad/LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/Sujanprasad/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Sujanprasad/LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -39,10 +42,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Sujanprasad/LeetCode/tree/master/0412-fizz-buzz) |
 | [3270-find-the-key-of-the-numbers](https://github.com/Sujanprasad/LeetCode/tree/master/3270-find-the-key-of-the-numbers) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Sujanprasad/LeetCode/tree/master/0412-fizz-buzz) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
