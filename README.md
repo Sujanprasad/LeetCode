@@ -34,9 +34,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Sujanprasad/LeetCode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/Sujanprasad/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Sujanprasad/LeetCode/tree/master/0205-isomorphic-strings) |
+| [0412-fizz-buzz](https://github.com/Sujanprasad/LeetCode/tree/master/0412-fizz-buzz) |
 | [0520-detect-capital](https://github.com/Sujanprasad/LeetCode/tree/master/0520-detect-capital) |
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Sujanprasad/LeetCode/tree/master/0412-fizz-buzz) |
 | [3270-find-the-key-of-the-numbers](https://github.com/Sujanprasad/LeetCode/tree/master/3270-find-the-key-of-the-numbers) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Sujanprasad/LeetCode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
