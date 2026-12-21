@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Sujanprasad/LeetCode/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/Sujanprasad/LeetCode/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Sujanprasad/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Sujanprasad/LeetCode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/Sujanprasad/LeetCode/tree/master/0217-contains-duplicate) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Sujanprasad/LeetCode/tree/master/0053-maximum-subarray) |
 | [0191-number-of-1-bits](https://github.com/Sujanprasad/LeetCode/tree/master/0191-number-of-1-bits) |
 ## Recursion
 |  |
@@ -110,5 +112,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Sujanprasad/LeetCode/tree/master/0053-maximum-subarray) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sujanprasad/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
