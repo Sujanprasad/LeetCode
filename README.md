@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Sujanprasad/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/Sujanprasad/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/Sujanprasad/LeetCode/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Sujanprasad/LeetCode/tree/master/0704-binary-search) |
 | [1470-shuffle-the-array](https://github.com/Sujanprasad/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Sujanprasad/LeetCode/tree/master/1929-concatenation-of-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Sujanprasad/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Sujanprasad/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/Sujanprasad/LeetCode/tree/master/0645-set-mismatch) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sujanprasad/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Sujanprasad/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Sujanprasad/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/Sujanprasad/LeetCode/tree/master/0645-set-mismatch) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sujanprasad/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Sujanprasad/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Sujanprasad/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/Sujanprasad/LeetCode/tree/master/0645-set-mismatch) |
 ## Divide and Conquer
 |  |
 | ------- |
