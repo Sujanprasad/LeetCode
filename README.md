@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/Sujanprasad/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Sujanprasad/LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Sujanprasad/LeetCode/tree/master/0412-fizz-buzz) |
 | [0633-sum-of-square-numbers](https://github.com/Sujanprasad/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [3270-find-the-key-of-the-numbers](https://github.com/Sujanprasad/LeetCode/tree/master/3270-find-the-key-of-the-numbers) |
@@ -142,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sujanprasad/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sujanprasad/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
