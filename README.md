@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Sujanprasad/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Sujanprasad/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0636-exclusive-time-of-functions](https://github.com/Sujanprasad/LeetCode/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/Sujanprasad/LeetCode/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Sujanprasad/LeetCode/tree/master/0704-binary-search) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sujanprasad/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sujanprasad/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sujanprasad/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0636-exclusive-time-of-functions](https://github.com/Sujanprasad/LeetCode/tree/master/0636-exclusive-time-of-functions) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sujanprasad/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Tree
 |  |
