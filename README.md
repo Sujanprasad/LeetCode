@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Sujanprasad/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [2485-find-the-pivot-integer](https://github.com/Sujanprasad/LeetCode/tree/master/2485-find-the-pivot-integer) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sujanprasad/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Sujanprasad/LeetCode/tree/master/0412-fizz-buzz) |
 | [0633-sum-of-square-numbers](https://github.com/Sujanprasad/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/Sujanprasad/LeetCode/tree/master/0672-bulb-switcher-ii) |
+| [2485-find-the-pivot-integer](https://github.com/Sujanprasad/LeetCode/tree/master/2485-find-the-pivot-integer) |
 | [3270-find-the-key-of-the-numbers](https://github.com/Sujanprasad/LeetCode/tree/master/3270-find-the-key-of-the-numbers) |
 | [3894-traffic-signal-color](https://github.com/Sujanprasad/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Simulation
