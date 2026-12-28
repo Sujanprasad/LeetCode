@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Sujanprasad/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/Sujanprasad/LeetCode/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sujanprasad/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2262-total-appeal-of-a-string](https://github.com/Sujanprasad/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sujanprasad/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Sujanprasad/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/Sujanprasad/LeetCode/tree/master/0520-detect-capital) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sujanprasad/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sujanprasad/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/Sujanprasad/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sujanprasad/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Sujanprasad/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Math
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sujanprasad/LeetCode/tree/master/0053-maximum-subarray) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sujanprasad/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/Sujanprasad/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 ## Greedy
 |  |
 | ------- |
