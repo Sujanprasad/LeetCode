@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Sujanprasad/LeetCode/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sujanprasad/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sujanprasad/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sujanprasad/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Sujanprasad/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sujanprasad/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Sujanprasad/LeetCode/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/Sujanprasad/LeetCode/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/Sujanprasad/LeetCode/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sujanprasad/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Sujanprasad/LeetCode/tree/master/0053-maximum-subarray) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sujanprasad/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/Sujanprasad/LeetCode/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sujanprasad/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Greedy
 |  |
 | ------- |
@@ -173,4 +176,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Sujanprasad/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sujanprasad/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sujanprasad/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sujanprasad/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
